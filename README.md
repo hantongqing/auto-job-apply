@@ -1,5 +1,14 @@
 # auto-job-apply
 
+## 纯演示网页
+
+[打开演示 Demo](https://hantongqing.github.io/auto-job-apply/)
+
+纯前端求职准备演示：结构化条件核对、人工分值规则计算、模板文案和模拟记录。无需 API Key，不调用 AI，不真实投递。
+
+---
+
+
 > **GitHub About：** AI 求职助手 Skill：简历解析 → JD 硬性条件核对 → A/B/C 匹配评分 → 生成投递包（开场白、HR模拟、简历优化建议）。保留人工确认环节，不进行无人值守批量投递。
 
 一个基于 AI Agent 的求职辅助 Skill，帮助用户从职位分析到投递准备完成完整流程：
